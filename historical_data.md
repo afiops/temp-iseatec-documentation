@@ -2,7 +2,7 @@
 
 The application now supports historical load of different files in order to extract necessary data for reviewing values and create various dashboards.
 
-## Prerquisites
+## Prerequisites
 
 ### Step 1 - Download Postman
 
